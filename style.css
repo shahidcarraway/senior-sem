@@ -1,1 +1,109 @@
+/* =========================
+   GENERAL WEBSITE SETTINGS
+========================= */
 
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #100d18;
+    color: #f5efff;
+    font-family: Georgia, serif;
+    margin: 0;
+    text-align: center;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    padding: 25px;
+    border-bottom: 1px solid #40334f;
+}
+
+header h2 {
+    font-size: 16px;
+    letter-spacing: 6px;
+    color: #d6a8ff;
+}
+
+
+/* =========================
+   MAIN SECTION
+========================= */
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 100px 20px;
+}
+
+
+/* =========================
+   MAIN HEADING
+========================= */
+
+h1 {
+    font-size: 60px;
+    color: #d6a8ff;
+    margin-bottom: 25px;
+    font-weight: normal;
+}
+
+
+/* =========================
+   PARAGRAPHS
+========================= */
+
+p {
+    font-size: 18px;
+    color: #c5bacf;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+button {
+    background-color: #d6a8ff;
+    color: #100d18;
+    border: none;
+    padding: 18px 35px;
+    margin-top: 30px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: white;
+    transform: scale(1.05);
+}
+
+
+/* =========================
+   MOBILE SCREEN
+========================= */
+
+@media (max-width: 650px) {
+
+    h1 {
+        font-size: 38px;
+    }
+
+    main {
+        padding: 70px 20px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+}
