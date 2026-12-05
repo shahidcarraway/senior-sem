@@ -17,9 +17,14 @@
         <h2>Ethical Choice</h2>
     </header>
 
-    <main>
+    
+<main>
 
-        <h1>Every Choice Leaves Consequences.</h1>
+    <!-- WELCOME SCREEN -->
+
+    <section id="welcome">
+
+        <h1>Every Choice Leaves a Shadow.</h1>
 
         <p>
             Every decision has a consequence.
@@ -27,10 +32,66 @@
             What will you choose?
         </p>
 
-        <button>Choose your Scenario</button>
+        <button onclick="startGame()">
+            ENTER THE MAZE
+        </button>
 
-    </main>
+    </section>
 
+
+    <!-- QUESTION SCREEN -->
+
+    <section id="game" style="display: none;">
+
+        <h1 id="question"></h1>
+
+        <p id="description"></p>
+
+        <div class="choices">
+
+            <div class="option" onclick="makeChoice(1)">
+
+                <img id="image1" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600">
+
+                <h2 id="option1"></h2>
+
+                <p id="description1"></p>
+
+            </div>
+
+
+            <div class="option" onclick="makeChoice(2)">
+
+                <img id="image2" src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=600">
+
+                <h2 id="option2"></h2>
+
+                <p id="description2"></p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ENDING SCREEN -->
+
+    <section id="ending" style="display: none;">
+
+        <h1 id="endingTitle">THE END</h1>
+
+        <p id="endingDescription"></p>
+
+        <button onclick="restartGame()">
+            TRY AGAIN
+        </button>
+
+    </section>
+
+</main>
+
+<script src="script.js"></script>
 </body>
-
 </html>
+
