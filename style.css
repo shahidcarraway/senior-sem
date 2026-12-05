@@ -107,3 +107,46 @@ button:hover {
     }
 
 }
+
+/* CHOICE CARDS */
+
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.option {
+    background-color: #211a2c;
+    width: 50%;
+    padding: 15px;
+    cursor: pointer;
+    border: 1px solid #514164;
+    transition: 0.3s;
+}
+
+.option:hover {
+    transform: translateY(-8px);
+    border-color: #d6a8ff;
+}
+
+.option img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.option h2 {
+    color: #d6a8ff;
+}
+
+@media (max-width: 650px) {
+    .choices {
+        flex-direction: column;
+    }
+
+    .option {
+        width: auto;
+    }
+}
