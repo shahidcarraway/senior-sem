@@ -153,6 +153,6 @@ button:hover {
 .scenario-buttons {
     display: flex;
     justify-content: center;
-    gap: 35px;
+    gap: 50px;
     margin-top: 40px;
 }
