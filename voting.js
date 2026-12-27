@@ -10,7 +10,7 @@
  */
 
 const SUPABASE_URL = "https://cmndyffrfowkpdlcxpya.supabase.co";
-const SUPABASE_ANON_KEY = "sb_publishable_oDXASIV1IPZA_h5dBqgJAw_DnNfb218";
+const SUPABASE_ANON_KEY = "sb_publishable_R9abskpHYK51AkGSzdkRKw_jPxSHq0i";
 
 const MORAL_MAZE_SCENARIOS = {
     1: "THE EARTHQUAKE",
