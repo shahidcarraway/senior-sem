@@ -6,14 +6,19 @@ let currentQuestion = 1;
 
 // START THE GAME
 
-function startGame() {
-
+function startGame(scenario) {
     document.getElementById("welcome").style.display = "none";
-
     document.getElementById("game").style.display = "block";
 
-    showQuestion(1);
-
+    if (scenario === 1) {
+        showQuestion(1);
+    }
+    else if (scenario === 2) {
+        showQuestion(2);
+    }
+    else if (scenario === 3) {
+        showQuestion(3);
+    }
 }
 
 
