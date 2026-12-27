@@ -10,7 +10,7 @@
  */
 
 const SUPABASE_URL = "https://cmndyffrfowkpdlcxpya.supabase.co";
-const SUPABASE_ANON_KEY = "sb_publishable_oDXASlV1IPZA_h5dBqgJAw_DnNfb218";
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNtbmR5ZmZyZm93a3BkbGN4cHlhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgzOTY5ODAsImV4cCI6MjExMzk3Mjk4MH0.QisotWMMNEYdyYWWGwco54RnfAAoRDTgU5MSLTTHVe8";
 
 const MORAL_MAZE_SCENARIOS = {
     1: "THE EARTHQUAKE",
