@@ -1,6 +1,7 @@
-/* =========================
-   GENERAL WEBSITE SETTINGS
-========================= */
+
+/* ==================================
+   GENERAL WEBSITE DESIGN
+================================== */
 
 * {
     box-sizing: border-box;
@@ -11,13 +12,14 @@ body {
     color: #f5efff;
     font-family: Georgia, serif;
     margin: 0;
+    min-height: 100vh;
     text-align: center;
 }
 
 
-/* =========================
+/* ==================================
    HEADER
-========================= */
+================================== */
 
 header {
     padding: 25px;
@@ -28,35 +30,27 @@ header h2 {
     font-size: 16px;
     letter-spacing: 6px;
     color: #d6a8ff;
+    margin: 0;
 }
 
 
-/* =========================
-   MAIN SECTION
-========================= */
+/* ==================================
+   MAIN CONTENT
+================================== */
 
 main {
-    max-width: 1000px;
+    max-width: 1100px;
     margin: auto;
-    padding: 100px 20px;
+    padding: 90px 25px;
 }
 
-
-/* =========================
-   MAIN HEADING
-========================= */
-
 h1 {
-    font-size: 60px;
+    font-size: 55px;
     color: #d6a8ff;
     margin-bottom: 25px;
     font-weight: normal;
+    line-height: 1.2;
 }
-
-
-/* =========================
-   PARAGRAPHS
-========================= */
 
 p {
     font-size: 18px;
@@ -65,93 +59,257 @@ p {
 }
 
 
-/* =========================
-   BUTTON
-========================= */
+/* ==================================
+   SMALL INTRO TEXT
+================================== */
+
+.eyebrow {
+    color: #a88bc5;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.intro {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+
+/* ==================================
+   SCENARIO SELECTION
+================================== */
+
+.selection-title {
+    color: #c5bacf;
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: normal;
+    margin-top: 65px;
+    margin-bottom: 25px;
+}
+
+.scenario-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    margin-top: 25px;
+}
+
+.scenario-buttons button {
+    flex: 1;
+    max-width: 300px;
+    min-height: 150px;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+
+.scenario-buttons button span {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-weight: normal;
+    letter-spacing: 1px;
+    color: #57436c;
+}
+
+
+/* ==================================
+   BUTTON DESIGN
+================================== */
 
 button {
     background-color: #d6a8ff;
     color: #100d18;
-    border: none;
-    padding: 18px 35px;
-    margin-top: 30px;
-    font-size: 13px;
+    border: 1px solid #d6a8ff;
+    padding: 18px 30px;
+    margin-top: 25px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
     font-weight: bold;
     letter-spacing: 3px;
     cursor: pointer;
-    transition: 0.3s;
+    transition: 0.3s ease;
 }
 
 button:hover {
-    background-color: white;
-    transform: scale(1.05);
+    background-color: #ffffff;
+    border-color: #ffffff;
+    transform: translateY(-5px);
 }
 
 
-/* =========================
-   MOBILE SCREEN
-========================= */
+/* ==================================
+   GAME SCREEN
+================================== */
 
-@media (max-width: 650px) {
+#game {
+    max-width: 950px;
+    margin: auto;
+}
+
+#game h1 {
+    font-size: 42px;
+    margin-bottom: 30px;
+}
+
+#description {
+    max-width: 850px;
+    margin: auto;
+    white-space: pre-line;
+    line-height: 1.9;
+    text-align: left;
+}
+
+
+/* ==================================
+   CHOICE CARDS
+================================== */
+
+#choices {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 45px;
+}
+
+#choices .option {
+    background-color: #211a2c;
+    border: 1px solid #514164;
+    flex: 1 1 220px;
+    max-width: 320px;
+    padding: 30px 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#choices .option:hover {
+    transform: translateY(-7px);
+    border-color: #d6a8ff;
+    background-color: #2c203b;
+}
+
+#choices .option h2 {
+    color: #d6a8ff;
+    font-size: 19px;
+    font-weight: normal;
+    line-height: 1.5;
+}
+
+#choices .option p {
+    font-size: 14px;
+    color: #c5bacf;
+    line-height: 1.6;
+}
+
+
+/* ==================================
+   RETURN TO MENU BUTTON
+================================== */
+
+.menu-button {
+    background-color: transparent;
+    border: 1px solid #514164;
+    color: #d6a8ff;
+    margin-top: 55px;
+}
+
+.menu-button:hover {
+    background-color: #211a2c;
+    border-color: #d6a8ff;
+}
+
+
+/* ==================================
+   ENDING SCREEN
+================================== */
+
+#ending {
+    max-width: 850px;
+    margin: auto;
+}
+
+#ending h1 {
+    font-size: 45px;
+    margin-bottom: 35px;
+}
+
+#endingDescription {
+    white-space: pre-line;
+    line-height: 2;
+    text-align: left;
+}
+
+
+/* ==================================
+   FOOTER
+================================== */
+
+footer {
+    border-top: 1px solid #40334f;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #776982;
+}
+
+
+/* ==================================
+   MOBILE DESIGN
+================================== */
+
+@media (max-width: 700px) {
+
+    main {
+        padding: 60px 20px;
+    }
 
     h1 {
         font-size: 38px;
     }
 
-    main {
-        padding: 70px 20px;
+    #game h1 {
+        font-size: 32px;
     }
 
-    p {
-        font-size: 16px;
+    #ending h1 {
+        font-size: 34px;
     }
 
-}
-
-/* CHOICE CARDS */
-
-.choices {
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-    margin-top: 40px;
-}
-
-.option {
-    background-color: #211a2c;
-    width: 50%;
-    padding: 15px;
-    cursor: pointer;
-    border: 1px solid #514164;
-    transition: 0.3s;
-}
-
-.option:hover {
-    transform: translateY(-8px);
-    border-color: #d6a8ff;
-}
-
-.option img {
-    width: 100%;
-    height: 250px;
-    object-fit: cover;
-}
-
-.option h2 {
-    color: #d6a8ff;
-}
-
-@media (max-width: 650px) {
-    .choices {
+    .scenario-buttons {
         flex-direction: column;
+        align-items: center;
+        gap: 20px;
     }
 
-    .option {
-        width: auto;
+    .scenario-buttons button {
+        width: 100%;
+        max-width: 400px;
+        min-height: 110px;
     }
+
+    #choices {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #choices .option {
+        width: 100%;
+        max-width: 450px;
+    }
+
 }
-.scenario-buttons {
-    display: flex;
+
     justify-content: center;
     gap: 50px;
     margin-top: 40px;
