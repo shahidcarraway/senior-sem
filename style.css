@@ -310,7 +310,114 @@ footer p {
 
 }
 
-    justify-content: center;
-    gap: 50px;
-    margin-top: 40px;
+
+/* ==================================
+   COMMUNITY RESULTS / LIVE TRACKER
+================================== */
+
+.tracker-button {
+    background: transparent;
+    color: #d6a8ff;
+    border-color: #8e69ad;
+    margin-left: 10px;
+}
+
+.tracker-button:hover {
+    color: #100d18;
+}
+
+#results {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.results-status,
+.vote-status {
+    color: #a88bc5;
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-top: 20px;
+}
+
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+    text-align: left;
+}
+
+.result-card {
+    background: #211a2c;
+    border: 1px solid #514164;
+    padding: 25px;
+}
+
+.result-card h2 {
+    color: #d6a8ff;
+    font-size: 18px;
+    font-weight: normal;
+    letter-spacing: 1px;
+    margin: 0 0 8px;
+}
+
+.result-total {
+    color: #a88bc5;
+    font-size: 12px;
+    margin: 0 0 22px;
+}
+
+.result-row {
+    margin: 18px 0;
+}
+
+.result-label-line {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    color: #f5efff;
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.result-label {
+    max-width: 75%;
+}
+
+.result-percent {
+    color: #d6a8ff;
+    white-space: nowrap;
+}
+
+.result-track {
+    height: 9px;
+    width: 100%;
+    background: #100d18;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.result-fill {
+    height: 100%;
+    background: #b887e8;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.result-empty {
+    color: #a88bc5;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+    .tracker-button {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .result-card {
+        padding: 20px;
+    }
 }

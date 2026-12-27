@@ -54,6 +54,29 @@
 
             </div>
 
+            <button class="tracker-button" onclick="showCommunityResults()">
+                VIEW COMMUNITY RESULTS
+            </button>
+
+        </section>
+
+
+        <!-- COMMUNITY RESULTS SCREEN -->
+
+        <section id="results" style="display: none;">
+            <p class="eyebrow">THE CROWD HAS SPOKEN</p>
+            <h1>THE PEOPLE HAVE SPOKEN.</h1>
+            <p class="intro">
+                See how other visitors reached their endings.
+                Results update as new decisions are submitted.
+            </p>
+            <p id="resultsStatus" class="results-status" aria-live="polite">
+                Connecting to the community results...
+            </p>
+            <div id="resultsGrid" class="results-grid"></div>
+            <button class="menu-button" onclick="hideCommunityResults()">
+                RETURN TO THE MAZE
+            </button>
         </section>
 
 
@@ -86,6 +109,12 @@
 
             <p id="endingDescription"></p>
 
+            <p id="voteStatus" class="vote-status" aria-live="polite"></p>
+
+            <button class="tracker-button" onclick="showCommunityResults()">
+                SEE COMMUNITY RESULTS
+            </button>
+
             <button onclick="restartGame()">
                 RETURN TO THE MAZE
             </button>
@@ -100,13 +129,9 @@
     </footer>
 
 
+    <!-- Supabase client (free tier) -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="voting.js"></script>
     <script src="script.js"></script>
-
 </body>
 </html>
-
-
-<script src="script.js"></script>
-</body>
-</html>
-

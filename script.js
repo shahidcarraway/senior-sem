@@ -451,6 +451,11 @@ function showEnding(title, description) {
 
     document.getElementById("endingTitle").innerText = title;
     document.getElementById("endingDescription").innerText = description;
+
+    // Record the visitor's final outcome for this scenario.
+    if (typeof recordOutcomeVote === "function") {
+        recordOutcomeVote(activeScenario, title);
+    }
 }
 
 function restartGame() {
