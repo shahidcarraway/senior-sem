@@ -1,12 +1,12 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title> Morality Maze</title>
+    <title>THE MORAL MAZE</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -14,59 +14,97 @@
 <body>
 
     <header>
-        <h2>Ethical Choice</h2>
+        <h2>THE MORAL MAZE</h2>
     </header>
 
-    
-<main>
+    <main>
 
-    <!-- WELCOME SCREEN -->
+        <!-- WELCOME SCREEN -->
 
-   
-<section id="welcome">
-    <h1>Every Choice Leaves a Shadow.</h1>
-    <p>
-        Every decision has a consequence.
-        Every path leads somewhere.
-        What will you choose?
-    </p>
+        <section id="welcome">
 
-    <div class="scenario-buttons">
-        <button onclick="startGame(1)">SCENARIO 1</button>
-        <button onclick="startGame(2)">SCENARIO 2</button>
-        <button onclick="startGame(3)">SCENARIO 3</button>
-    </div>
-</section>
+            <p class="eyebrow">AN INTERACTIVE MORAL EXPERIENCE</p>
+
+            <h1>Every Choice Leaves a Shadow.</h1>
+
+            <p class="intro">
+                Every decision has a consequence.
+                Every path leads somewhere.
+                What will you choose?
+            </p>
+
+            <h3 class="selection-title">CHOOSE YOUR SCENARIO</h3>
+
+            <div class="scenario-buttons">
+
+                <button onclick="startGame(1)">
+                    SCENARIO 1
+                    <span>The Earthquake</span>
+                </button>
+
+                <button onclick="startGame(2)">
+                    SCENARIO 2
+                    <span>The Judgment</span>
+                </button>
+
+                <button onclick="startGame(3)">
+                    SCENARIO 3
+                    <span>The Fire</span>
+                </button>
+
+            </div>
+
+        </section>
 
 
-    <!-- QUESTION SCREEN -->
+        <!-- GAME SCREEN -->
 
-    <section id="game" style="display: none;">
+        <section id="game" style="display: none;">
 
-        <h1 id="question"></h1>
+            <p class="eyebrow">YOUR DECISIONS SHAPE THE STORY</p>
 
-        <p id="description"></p>
+            <h1 id="question"></h1>
 
-       <div class="choices" id="choices"></div>
+            <p id="description"></p>
 
-    </section>
+            <div class="choices" id="choices"></div>
+
+            <button class="menu-button" onclick="restartGame()">
+                RETURN TO SCENARIOS
+            </button>
+
+        </section>
 
 
-    <!-- ENDING SCREEN -->
+        <!-- ENDING SCREEN -->
 
-    <section id="ending" style="display: none;">
+        <section id="ending" style="display: none;">
 
-        <h1 id="endingTitle">THE END</h1>
+            <p class="eyebrow">YOUR JOURNEY HAS ENDED</p>
 
-        <p id="endingDescription"></p>
+            <h1 id="endingTitle">THE END</h1>
 
-        <button onclick="restartGame()">
-            TRY AGAIN
-        </button>
+            <p id="endingDescription"></p>
 
-    </section>
+            <button onclick="restartGame()">
+                RETURN TO THE MAZE
+            </button>
 
-</main>
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>THE MORAL MAZE — EVERY CHOICE LEAVES A SHADOW.</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
 
 <script src="script.js"></script>
 </body>
