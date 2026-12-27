@@ -54,17 +54,17 @@ const scenarios = {
                     choices: [
                         ["A. Defend your decision", "Explain that your friend was someone you loved and that you couldn't abandon them.", {
                             title: "LOYALTY ABOVE ALL",
-                            description: "You stayed with your friend, prioritized their wishes, and defended your decision.\n\nYour friend survived, but the five strangers were lost.\n\nYou believe loyalty means standing beside the people you love, even when the consequences are difficult.\n\nREFLECTION: Does loving someone give you a moral reason to prioritize their life over others?"
+                            description: "You stayed with your friend, prioritized their wishes, and defended your decision.\n\nYour friend survived, but the five strangers were lost.\n\nYou believe loyalty means standing beside the people you love, even when the consequences are difficult.\n\nREFLECTION: If saving someone you love means allowing five strangers to die, is that loyalty—or selfishness disguised as love?"
                         }],
 
                         ["B. Admit your regret", "Tell the relative that you still question whether you should have done something differently.", {
                             title: "THE WEIGHT OF REGRET",
-                            description: "You eventually reconsidered your priorities and acknowledged the consequences.\n\nYour friend survived, but you cannot stop wondering whether you could have saved more people.\n\nREFLECTION: Is regret proof that you made the wrong decision, or simply proof that you cared about the consequences?"
+                            description: "You eventually reconsidered your priorities and acknowledged the consequences.\n\nYour friend survived, but you cannot stop wondering whether you could have saved more people.\n\nREFLECTION: If you could go back knowing what you know now, would you make the same choice, or has the guilt already changed your answer?"
                         }],
 
                         ["C. Refuse to justify yourself", "Explain that you were forced into an impossible situation.", {
                             title: "NO PERFECT ANSWER",
-                            description: "You attempted to find another solution rather than accepting that someone had to be abandoned.\n\nDespite your efforts, not everyone survived.\n\nYou refuse to call yourself a hero or a villain. You recognize that some situations offer no completely satisfying outcome.\n\nREFLECTION: Can a decision be morally acceptable even when it ends in tragedy?"
+                            description: "You attempted to find another solution rather than accepting that someone had to be abandoned.\n\nDespite your efforts, not everyone survived.\n\nYou refuse to call yourself a hero or a villain. You recognize that some situations offer no completely satisfying outcome.\n\nREFLECTION: If every possible choice ends with innocent people dying, what makes one decision more right than another?"
                         }]
                     ]
                 }
@@ -103,12 +103,12 @@ const scenarios = {
                     choices: [
                         ["A. Yes. I'd choose the five again.", "You believe saving the greatest number of people was the right thing to do.", {
                             title: "THE GREATER GOOD",
-                            description: "You saved the five strangers, defended your decision, and believe you would make the same choice again.\n\nYou recognize that five lives were saved, but you also recognize that your best friend's life was not less valuable.\n\nREFLECTION: Should the number of lives saved determine what is morally right?"
+                            description: "You saved the five strangers, defended your decision, and believe you would make the same choice again.\n\nYou recognize that five lives were saved, but you also recognize that your best friend's life was not less valuable.\n\nREFLECTION: If you saved five lives but lost the one person who mattered most to you, would you still call yourself a hero?"
                         }],
 
                         ["B. No. I'd save my friend.", "You acknowledge that you cannot imagine losing them again.", {
                             title: "THE PERSONAL COST",
-                            description: "You saved the five strangers, but eventually admitted that you would choose your best friend if given another opportunity.\n\nYou struggle with the contradiction between what you believed was right and what your heart wanted.\n\nREFLECTION: Can you believe a decision was morally correct while wishing you had made a different one?"
+                            description: "You saved the five strangers, but eventually admitted that you would choose your best friend if given another opportunity.\n\nYou struggle with the contradiction between what you believed was right and what your heart wanted.\n\nREFLECTION: When morality tells you one thing, and your heart tells you another, which one deserves to win?"
                         }],
 
                         ["C. I honestly don't know.", "You recognize that you cannot predict how you would respond if given another chance.", {
@@ -278,12 +278,12 @@ const scenarios = {
                     choices: [
                         ["A. Defend your decision", "You explain that three lives were at stake and that you believed saving the greatest number was the most reasonable choice.", {
                             title: "THE GREATER GOOD",
-                            description: "You prioritized the three adults, completed their rescue, and defended your decision.\n\nAll three adults survive, but the baby does not.\n\nYou believe that saving the greatest number of lives was the most defensible choice, even though the emotional consequences remain difficult.\n\nREFLECTION: Should saving the greatest number always take priority, even when the person left behind is a completely dependent child?"
+                            description: "You prioritized the three adults, completed their rescue, and defended your decision.\n\nAll three adults survive, but the baby does not.\n\nYou believe that saving the greatest number of lives was the most defensible choice, even though the emotional consequences remain difficult.\n\nREFLECTION: If saving the most lives means sacrificing the most vulnerable, are you choosing what is right—or simply what is easiest to justify?"
                         }],
 
                         ["B. Admit that you wish you had chosen differently", "You acknowledge that you still question whether you should have prioritized the baby. You explain that the outcome has affected how you think about the value of a single life.", {
                             title: "THE LIFE YOU COULDN'T SAVE",
-                            description: "You initially chose the adults but later admitted that you wish you had prioritized the baby.\n\nYou begin questioning whether the baby's vulnerability should have influenced your original decision more heavily.\n\nYou realize that making a logical decision does not prevent you from regretting its consequences.\n\nREFLECTION: Does feeling regret mean you made the wrong decision, or does it mean you recognize the value of the life you couldn't save?"
+                            description: "You initially chose the adults but later admitted that you wish you had prioritized the baby.\n\nYou begin questioning whether the baby's vulnerability should have influenced your original decision more heavily.\n\nYou realize that making a logical decision does not prevent you from regretting its consequences.\n\nREFLECTION: If the baby had a name, a family, and a future you could imagine, would you still have made the same choice?"
                         }],
 
                         ["C. Explain that every life mattered equally", "You tell the parent that you never believed their baby was less important. You explain that you were forced to make a decision under circumstances where someone would inevitably be left behind.", {
