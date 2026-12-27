@@ -9,7 +9,7 @@
  * NEVER paste a Supabase service_role key into this file.
  */
 
-const SUPABASE_URL = "https://cmndyffrfowkpdlcxpya.supabase.co/rest/v1/";
+const SUPABASE_URL = "https://cmndyffrfowkpdlcxpya.supabase.co";
 const SUPABASE_ANON_KEY = "sb_publishable_oDXASlV1IPZA_h5dBqgJAw_DnNfb218";
 
 const MORAL_MAZE_SCENARIOS = {
