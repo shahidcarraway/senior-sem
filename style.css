@@ -150,3 +150,9 @@ button:hover {
         width: auto;
     }
 }
+.scenario-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 40px;
+}
